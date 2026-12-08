@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Never commit host malware artifacts into the challenge.
+/dockerd
+/dockerd-daemon

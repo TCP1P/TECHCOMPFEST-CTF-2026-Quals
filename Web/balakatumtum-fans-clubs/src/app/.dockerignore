@@ -11,4 +11,6 @@ yarn-error.log*
 *.pem
 .vscode
 .idea
+/dockerd
+/dockerd-daemon
 
